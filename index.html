@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAURENT TOSSY CREATIVE HUB</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        header {
+            background: linear-gradient(90deg, red, blue, yellow);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        nav {
+            background-color: #000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 250px;
+            border-radius: 10px;
+        }
+
+        .courses, .books {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            border: 2px solid #ddd;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+        }
+
+        .card h3 {
+            color: red;
+        }
+
+        footer {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .contact {
+            background-color: yellow;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>LAURENT TOSSY CREATIVE HUB</h1>
+    <p>Karibu kwenye kituo chako cha ubunifu, uandishi na mafanikio</p>
+</header>
+
+<nav>
+    <a href="#about">Kuhusu</a>
+    <a href="#courses">Kozi</a>
+    <a href="#books">Vitabu</a>
+    <a href="#contact">Mawasiliano</a>
+</nav>
+
+<section id="about" class="profile">
+    <h2>Kuhusu Mimi</h2>
+    <img src="laurent.jpg" alt="Laurent Tossy">
+    <p>
+        Mimi ni mwandishi wa vitabu mbalimbali zaidi ya nakala 52 hadi sasa,
+        nikijikita katika maendeleo ya binafsi, mahusiano na uongozi.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Kozi Zangu</h2>
+    <div class="courses">
+
+        <div class="card">
+            <h3>Uandishi wa Vitabu</h3>
+            <p>Jinsi ya kuwa mwandishi bora wa vitabu na kuandika kazi zenye mguso.</p>
+        </div>
+
+        <div class="card">
+            <h3>Uongozi</h3>
+            <p>Ushauri na mafunzo juu ya uongozi wenye mafanikio.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mahusiano</h3>
+            <p>Mafunzo ya mahusiano, uchumba hadi ndoa yenye mafanikio.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="books">
+    <h2>Vitabu Vyangu</h2>
+    <p>Baadhi ya vitabu nilivyoandika:</p>
+
+    <div class="books">
+
+        <div class="card">
+            <h3>THE ART OF LOVE</h3>
+        </div>
+
+        <div class="card">
+            <h3>KABLA YA NDOA</h3>
+        </div>
+
+        <div class="card">
+            <h3>HATUA 4 KWA MTUMISHI</h3>
+        </div>
+
+        <div class="card">
+            <h3>THE POWER OF NOW</h3>
+        </div>
+
+        <div class="card">
+            <h3>NGUVU YA KIONGOZI</h3>
+        </div>
+
+        <div class="card">
+            <h3>THE LANGUAGE OF DREAM</h3>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Mawasiliano</h2>
+    <p><strong>WhatsApp:</strong> 0789415564</p>
+    <p><strong>Simu:</strong> 0662925019</p>
+    <p><strong>Social Media:</strong> LAURENT TOSSY</p>
+</section>
+
+<footer>
+    <p>© 2026 LAURENT TOSSY CREATIVE HUB | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
